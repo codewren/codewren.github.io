@@ -49,9 +49,6 @@
     - rust lang
       - [Rust Structs Creation and Destruction](/Computer%20Programming/rust-lang/Rust%20Structs%20Creation%20and%20Destruction.md)
       - [The Cpp to Rust Mental Map   Function](/Computer%20Programming/rust-lang/The%20Cpp%20to%20Rust%20Mental%20Map%20-%20Function.md)
-    - software dev tool chain
-      - utilities
-        - [tmux quick sheet](/Computer%20Programming/software%20dev%20tool%20chain/utilities/tmux%20quick%20sheet.md)
     - vscode
       - [Manual Remote SSH VS Code Server Install](/Computer%20Programming/vscode/Manual%20Remote%20SSH%20VS%20Code%20Server%20Install.md)
       - [VS Code Remote SSH Custom Port](/Computer%20Programming/vscode/VS%20Code%20Remote%20SSH%20Custom%20Port.md)
@@ -113,6 +110,12 @@
         - [Lifeboat](/K12Education/English/Vocabulary/Lifeboat.md)
     - [open courses](/K12Education/open-courses.md)
   - [SOHOIT](/SOHOIT/README.md)
+    - DevTool
+      - tmux
+        - [tmux quick sheet](/SOHOIT/DevTool/tmux/tmux%20quick%20sheet.md)
+      - zellij
+        - [Zellij Quick Sheet](/SOHOIT/DevTool/zellij/Zellij%20Quick%20Sheet.md)
+        - [readme](/SOHOIT/DevTool/zellij/readme.md)
     - Diagrams as Code
       - [Diagramming Tools](/SOHOIT/Diagrams%20as%20Code/Diagramming%20Tools.md)
     - DockerContainers
@@ -144,6 +147,7 @@
     - [LinuxRHELAdmin](/SOHOIT/LinuxRHELAdmin/README.md)
       - [OpenEuler.DataSheet](/SOHOIT/LinuxRHELAdmin/OpenEuler.DataSheet.md)
     - LinuxUbuntuAdmin
+      - [Change Ubuntu Hostname Permanently](/SOHOIT/LinuxUbuntuAdmin/Change%20Ubuntu%20Hostname%20Permanently.md)
       - [Install Self Signed Certificate on Ubuntu](/SOHOIT/LinuxUbuntuAdmin/Install%20Self-Signed%20Certificate%20on%20Ubuntu.md)
       - WSLUbuntu
         - [WSL Ubuntu Enable sshd service](/SOHOIT/LinuxUbuntuAdmin/WSLUbuntu/WSL%20Ubuntu%20Enable%20sshd%20service.md)
